@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pgvector
+anthropic
+pypdf
+python-dotenv
+pytest
+httpx
